@@ -11,5 +11,8 @@
   },
   "windows": {
     "url": "https://github.com/mehmed18q/chilik-site/releases/download/v0.4.0/chilik-windows.zip"
+  },
+  "ios": {
+    "url": "https://github.com/mehmed18q/chilik-site/releases/download/v0.4.0/chilik-ios.ipa"
   }
 }
