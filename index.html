@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>چیلیک، دفتر خاطره‌های مشترک</title>
+<meta name="description" content="چیلیک خاطره‌ها، عکس‌ها و آهنگ‌های شما را روی دستگاه‌های خودتان نگه می‌دارد. دانلود، راهنمای فعال‌سازی و پشتیبانی.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Vazirmatn; src: url(fonts/Vazirmatn-Regular.ttf); font-display: swap; }
+@font-face { font-family: Vazirmatn; font-weight: 700; src: url(fonts/Vazirmatn-Bold.ttf); font-display: swap; }
+:root { color-scheme: light dark; --ground: #f2f2f7; --top: #dedcf4; --card: #fff; --ink: #0b0b10; --soft: #62626b; --tint: #5546d8; --on-tint: #fff; --line: #d9d9de; }
+@media (prefers-color-scheme: dark) { :root { --ground: #000; --top: #17173a; --card: #1c1c1e; --ink: #f5f5f7; --soft: #a0a0a8; --tint: #8b80ff; --on-tint: #0b0b10; --line: #38383a; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 17px/1.9 Vazirmatn, system-ui, sans-serif; color: var(--ink); background: linear-gradient(var(--top), var(--ground) 34rem) var(--ground); }
+main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+header { text-align: center; padding: 4rem 1.25rem 2rem; }
+header img { width: 96px; border-radius: 22px; }
+h1 { font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.4; margin: 1rem 0 .25rem; }
+h2 { font-size: 1.5rem; margin: 3.5rem 0 1rem; }
+p { margin: .5rem 0; }
+.soft { color: var(--soft); }
+a { color: var(--tint); }
+.downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem; }
+.card { background: var(--card); border-radius: 26px; padding: 1.1rem 1.3rem; }
+.card h3 { margin: 0; font-size: 1.1rem; }
+.button { display: inline-block; margin-top: .6rem; padding: .45rem 1.3rem; border-radius: 99px; background: var(--tint); color: var(--on-tint); font-weight: 700; text-decoration: none; }
+.pictures { display: flex; gap: 1rem; overflow-x: auto; padding: .5rem 1.25rem 1.5rem; margin: 2.5rem -1.25rem 0; scroll-snap-type: x mandatory; }
+.pictures img { width: 230px; height: auto; border-radius: 28px; border: 1px solid var(--line); scroll-snap-align: center; flex: none; }
+ul, ol { margin: 0; padding-inline-start: 1.4rem; }
+li { margin: .35rem 0; }
+code, .ltr { direction: ltr; unicode-bidi: isolate; }
+code { font-size: .85em; background: var(--ground); border-radius: 8px; padding: .1rem .45rem; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: .6rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 700; padding-inline-end: 1rem; }
+tr:last-child td { border: 0; }
+footer { padding-block: 3rem; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <h1>چیلیک</h1>
+  <p class="soft">دفتر خاطره‌های مشترک؛ روی دستگاه‌های خودتان، نه روی اینترنت.</p>
+</header>
+<main>
+  <div class="pictures">
+    <img src="pictures/timeline_fa_light.png" width="780" height="1688" alt="خانهٔ چیلیک با خاطره‌ها ماه به ماه">
+    <img src="pictures/memory_fa_light.png" width="780" height="1688" alt="یک خاطره با جزئیات و روایت‌ها">
+    <img src="pictures/venues_fa_light.png" width="780" height="1688" alt="کافه‌ها و رستوران‌ها">
+    <img src="pictures/player_fa_dark.png" width="780" height="1688" alt="پخش آهنگ">
+    <img src="pictures/fund_fa_light.png" width="780" height="1688" alt="صندوق مشترک">
+  </div>
+
+  <h2 id="download">دانلود <span class="soft" id="version"></span></h2>
+  <div class="downloads">
+    <div class="card"><h3>اندروید</h3><p class="soft">فایل APK را باز کن و نصب را تأیید کن.</p><a class="button" data-platform="android" hidden>دانلود</a><span class="soft" data-soon="android">به‌زودی</span></div>
+    <div class="card"><h3>ویندوز</h3><p class="soft">فایل zip را باز کن و <code>chilik.exe</code> را اجرا کن.</p><a class="button" data-platform="windows" hidden>دانلود</a><span class="soft" data-soon="windows">به‌زودی</span></div>
+    <div class="card"><h3>لینوکس</h3><p class="soft">اوبونتو ۲۶٫۰۴؛ فایل را باز کن و <code>./install.sh</code> را بزن.</p><a class="button" data-platform="linux" hidden>دانلود</a><span class="soft" data-soon="linux">به‌زودی</span></div>
+    <div class="card"><h3>آیفون</h3><p class="soft">نسخهٔ آیفون را از پشتیبانی بگیر.</p><a class="button" href="https://t.me/+989217074648">پیام در تلگرام</a></div>
+  </div>
+
+  <h2>چه کارهایی می‌کند؟</h2>
+  <div class="card"><ul>
+    <li>خاطره با عکس، ویدئو، صدا، مکان، آب‌وهوا و روایت هر نفر</li>
+    <li>سینک مستقیم گوشی و لپ‌تاپ روی یک وای‌فای، بدون سرور</li>
+    <li>آرزوها، نامه‌ها، کپسول زمان، مناسبت‌ها و یادآور</li>
+    <li>کافه‌ها و رستوران‌ها با امتیاز و خاطره‌های همان‌جا</li>
+    <li>آهنگ‌ها و صندوق مشترک برای خرج‌ها</li>
+  </ul></div>
+
+  <h2 id="activation">فعال‌سازی</h2>
+  <div class="card"><table>
+    <tr><td>۳۰ روز اول</td><td>همه‌چیز رایگان و کامل باز است.</td></tr>
+    <tr><td>روز ۳۰ تا ۹۰</td><td>فقط می‌توانی خاطره‌ها را ببینی؛ ثبت، ویرایش، سینک، اشتراک و خروجی بسته می‌شود. فعال‌سازی ۳۰٪ گران‌تر است.</td></tr>
+    <tr><td>بعد از ۹۰ روز</td><td>کل برنامه تا وقتی فعالش کنی قفل می‌شود و فعال‌سازی دو برابر است. خاطره‌ها پاک نمی‌شوند.</td></tr>
+  </table></div>
+  <p>هزینه یک بار است، برای همیشه و برای <strong>یک دستگاه</strong>: معادل ۱۰ سوت (یک‌صدم گرم) طلای ۱۸ عیار به قیمت همان روز. اگر خبر نسخهٔ تازه و دانلود از داخل اپ را هم بخواهی ۳۰٪ اضافه می‌شود. بدون آن هم نسخه‌های تازه همیشه همین‌جا هستند.</p>
+  <ol>
+    <li>در برنامه به «تنظیمات» و بعد «فعال‌سازی» برو. برای دیدن قیمت، اینترنت لازم است.</li>
+    <li>دقیقاً همان مبلغی را که می‌بینی، تا تومان آخر، به کارتی که در برنامه آمده واریز کن.</li>
+    <li>رسید و کد درخواست را با تلگرام یا پیامک به پشتیبانی بفرست.</li>
+    <li>بعد از دیده شدن واریز، کد فعال‌سازی را می‌گیری؛ همان‌جا واردش کن.</li>
+  </ol>
+
+  <h2>پیش از حذف برنامه</h2>
+  <div class="card"><p>خاطره‌ها فقط روی دستگاه خودت هستند و با حذف برنامه از گوشی پاک می‌شوند. اگر لازمشان داری، قبلش با یک دستگاه دیگر سینک کن یا خروجی بگیر. روی لینوکس <code>uninstall.sh</code> و روی ویندوز <code>uninstall.cmd</code> برنامهٔ حذف است و همهٔ داده‌ها را پاک می‌کند.</p></div>
+
+  <h2 id="support">پشتیبانی، انتقاد و پیشنهاد</h2>
+  <div class="card"><p>تلگرام یا پیامک: <a class="ltr" href="tel:+989217074648">۰۹۲۱۷۰۷۴۶۴۸</a></p><a class="button" href="https://t.me/+989217074648">پیام در تلگرام</a></div>
+</main>
+<footer class="soft">چیلیک</footer>
+<script>
+fetch('version.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(release => {
+  if (!release) return;
+  const persian = text => text.replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+  document.getElementById('version').textContent = 'نسخهٔ ' + persian(release.version);
+  for (const button of document.querySelectorAll('[data-platform]')) {
+    const url = release[button.dataset.platform]?.url;
+    if (!url) continue;
+    button.href = url;
+    button.hidden = false;
+    document.querySelector(`[data-soon="${button.dataset.platform}"]`).hidden = true;
+  }
+}).catch(() => {});
+</script>
+</body>
+</html>
